@@ -1,0 +1,22 @@
+Generate additional JUnit 5 regression tests for the following function under test (FUT):
+{signature}
+The FUT is the method of this signature declared in {declaring_class}.
+
+The existing test classes {existing_classes} are shown below. Do not modify, repeat, or return them. Write a new class named {new_class} in the same package, containing only new @Test methods. Each new test must be self-contained: copy any setup it needs instead of referring to the existing classes.
+
+Treat the supplied implementation as the reference for expected results, state changes, and exceptions. Characterize what the reference actually does, including any exception it throws, rather than what it should do. Keep production code unchanged.
+
+Return only the complete Java source of {new_class}, with an appropriate package declaration. Use the available project dependencies. Tests must run locally without external services. Tests are compiled and run with Java {java_version}.
+
+An automated analysis of the existing tests against the reference implementation found these obligations still unchecked. Each is an input, branch or exception-handling case that the FUT itself handles:
+{unmet_bva_and_cfa_obligations}
+
+Add at least one test for each listed obligation that can be reached through the FUT. Skip any obligation that cannot be reached.
+
+Assert the reference implementation's behavior precisely enough to tell it apart from other plausible behaviors: for an exception, also check its message or other distinguishing details, not only its type; for a result, check the exact value or resulting state, not only that it is non-null or of some type.
+
+Build inputs through the public API of the production code where possible, for example create a valid object or data with the library itself and then modify or truncate it, rather than hand-assembling binary formats or setting internal state through protected or package-private members, so that each test really reaches the case it targets.
+
+{existing_test_classes}
+
+{source_context}

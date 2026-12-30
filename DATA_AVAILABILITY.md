@@ -44,6 +44,11 @@ MIT covers our original material only. When using the packages, please respect
 upstream licenses and retain their notices. See
 [source distribution](SOURCE_DISTRIBUTION.md) for Stack v2 licensing references.
 
+The [RQ5 fault lists](benchmarks/real-faults/README.md), selection scripts and prompt
+templates are included in Git. The faulty and fixed projects are not
+redistributed and can be checked out from Defects4J and GrowingBugs. Generated
+RQ5 tests and per-fault results are not included.
+
 ## Restore the Artifacts
 
 Extract `ObligBench.zip` into the repository root to restore source projects under

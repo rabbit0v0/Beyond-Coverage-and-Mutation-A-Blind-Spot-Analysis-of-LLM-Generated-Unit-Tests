@@ -239,6 +239,12 @@ calls, source workdirs, or mutation execution. It writes `summary.md`,
 root. The analyzer can combine multiple input files into an aggregate report,
 it does not compile tests or collect new mutants.
 
+### Real-Fault Study (RQ5)
+
+The [real-fault benchmark](benchmarks/real-faults/README.md) lists the 139 selected
+Defects4J and GrowingBugs faults and explains how they were chosen, how to
+regenerate the lists, and which prompt each round uses.
+
 ### Rerun the Evaluation
 
 Independently rerunning the original
@@ -259,9 +265,11 @@ model calls are not guaranteed to generate identical tests.
 | `scripts/run_java_pilot.py`, `scripts/run_java_sota_pipelines.py` | Test generation |
 | `scripts/run_panta_benchmark.py` | External Panta baseline adapter |
 | `scripts/evaluate_panta_results.py`, `scripts/collect_java_coverage.py` | Evaluate generated Panta tests and collect execution coverage |
-| `prompts/` | Generation and repair prompt templates |
+| `prompts/` | Generation and repair prompt templates (`java_*` for ObligBench, `real_fault_*` for RQ5) |
 | `examples/java-tests/` | Self-contained executable example |
 | `benchmarks/java-complexity-v2/` | Current benchmark manifests and availability notes |
+| `benchmarks/real-faults/` | Real faults from Defects4J and GrowingBugs used in RQ5 |
+| `scripts/select_real_fault_cases.py`, `scripts/label_fault_location.py`, `scripts/select_growingbugs_cases.py` | Select the RQ5 faults |
 | `analysis/final-mixed-runs/release/` | Compact final treatment/control profiles and provenance |
 | `docs/` | Evaluation, schemas, and reproduction instructions |
 

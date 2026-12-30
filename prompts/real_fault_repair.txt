@@ -1,0 +1,8 @@
+{prompt_of_the_failed_round}
+
+YOUR {new_class} SOURCE:
+{generated_test_class}
+
+{compiler_or_junit_output}
+
+Revise {new_class} using this compilation and execution feedback from the reference implementation. Correct errors and expectations that disagree with the reference. Do not modify the existing classes. Return only the complete {new_class} class.

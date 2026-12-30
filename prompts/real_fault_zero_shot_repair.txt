@@ -1,0 +1,8 @@
+{prompt_of_the_failed_round}
+
+YOUR {new_class} SOURCE:
+{generated_test_class}
+
+{compiler_or_junit_output}
+
+Use this single fix iteration to return a complete, executable {new_class} class. Correct compilation errors and expectations inconsistent with the reference. Keep the same scope and restrictions. Return only Java source.

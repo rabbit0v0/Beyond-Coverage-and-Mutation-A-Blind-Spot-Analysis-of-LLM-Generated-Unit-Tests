@@ -56,14 +56,14 @@ do not rerun tests or mutations.
 python scripts/compare_complexity.py \
   --treatment analysis/final-mixed-runs/release/treatment \
   --control analysis/final-mixed-runs/release/control \
-  --out evaluation-output/rq5-comparison.csv
+  --out evaluation-output/complexity-comparison.csv
 python scripts/compute_funnel_numbers.py
 python scripts/plot_failure_analysis.py \
   analysis/final-mixed-runs/release/treatment/blindspot_profiles.jsonl.gz \
   --out-dir evaluation-output/paper-failures --prefix treatment
 ```
 
-The comparison command writes treatment/control comparisons for RQ5 to a CSV.
+The comparison command writes supplementary treatment/control comparisons to a CSV.
 The funnel command prints execution and scoring-eligibility counts for the
 paper's funnel table, while the failure plotter writes RQ1 failure distributions
 and figures under `evaluation-output/paper-failures/`.
@@ -82,7 +82,8 @@ remains separate from evaluation.
 | RQ2 BVA (`fig:bva-heatmap`) | Final treatment profiles | Analyzer with `--saved-profiles` produces boundary-value reports and category data |
 | RQ3 CFA (`tab:cfa-heatmap`, `fig:cfa-heatmap`) | Final treatment profiles | Analyzer with `--saved-profiles` produces construct scores and denominators |
 | RQ4 Oracle Strength (`fig:os-return-type-heatmap`) | Final treatment profiles | Analyzer with `--saved-profiles` produces return/exception reports and return-type data |
-| RQ5 complexity (`fig:rq5-heatmap`) | Separate treatment/control profiles | `compare_complexity.py` produces per-construct comparisons and denominators |
+| RQ5 real faults | Defects4J and GrowingBugs checkouts | [Fault lists, selection scripts and prompts](../benchmarks/real-faults/README.md) |
+| Supplementary complexity comparison (not in the paper) | Separate treatment/control profiles | `compare_complexity.py` produces per-construct comparisons and denominators |
 | Eligibility-funnel table | Final treatment profiles | `compute_funnel_numbers.py --profiles ...` |
 
 The combined analyzer, `analyze_java_blindspots.py`, produces `summary.md` and

@@ -99,6 +99,9 @@ benchmarks/java-complexity-v2/manifests/*
 !benchmarks/java-complexity-v2/manifests/java_v2_mixed_treatment.jsonl
 !benchmarks/java-complexity-v2/manifests/java_v2_mixed_control.jsonl
 
+# Publish the RQ5 real-fault lists.
+!benchmarks/real-faults/
+
 # Generated evaluation outputs
 evaluation-output/
 **/target/

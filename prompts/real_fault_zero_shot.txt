@@ -1,0 +1,7 @@
+Generate a JUnit 5 regression test class named {new_class} for this function under test (FUT):
+{signature}
+The FUT is the method of this signature declared in {declaring_class}.
+The full focal class and supporting source below provide context. Focus assertions and scenarios on this FUT; other methods may be used for setup and observation. Use the actual signature and parameter names in source if the displayed signature omits annotations or uses a descriptive parameter name. Return only Java code. You may declare the focal class package to access package/protected members. Characterize existing reference behavior, including exceptions. Keep production code unchanged. Do not use reflection, filesystem, network, real sleeps, timers, or randomness. JUnit 5 and original production dependencies are available. Inject lightweight collaborators when needed. Tests are compiled and run with Java {java_version}.
+
+REFERENCE SOURCE CONTEXT:
+{source_context}
